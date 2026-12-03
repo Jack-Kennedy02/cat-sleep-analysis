@@ -1,4 +1,9 @@
 /cat_breeds_clean.csv
 /cat_breeds_dirty.csv
 /catboost_info
-/cleaned_data.csv
+/cleaned_data.csv.DS_Store
+.vscode/
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
