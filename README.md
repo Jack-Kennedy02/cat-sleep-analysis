@@ -73,7 +73,7 @@ Target: `Sleep_time_hours`. Features: every other column, with categoricals one-
 
 ![Feature importance and predictions](figs/model_results.png)
 
-- The tree models clearly beat linear regression, which fits the U-shaped age effect: a straight line can't capture "high, then low, then high again."
+- The tree models clearly beat linear regression because they can fit the U-shaped age effect, and a straight line can't capture "high, then low, then high again."
 - The three tree models are within cross-validation noise of each other; CatBoost is the most stable across folds.
 - Age accounts for about 63% of CatBoost's feature importance.
 
